@@ -60,6 +60,7 @@ In late 2025, the almost universally-held opinion among the sceptics was:
 I do not share the last part. IMHO, LLM use is not acceptable in any field where a simple preventable mistake may cause harm. The reason is simple: AI cannot bear responsibility. Here are some examples:
 - Law. Hallucinations of precedents can easily lead to a wrongful conviction in case law. I still cannot believe how lawyers caught using LLMs are not being disbarred on the spot.
 - Practicing medicine. Dr. House's approach of confirming or rejecting the diagnosis based on an autopsy is not applicable in the real world.
+- War. Hallucinated intelligence can easily lead to war crimes. "I was just following orders" didn't work in Nuremberg, ["The AI said it wasn't a school"](https://en.wikipedia.org/wiki/2026_Minab_school_attack) shouldn't work either.
 - Development of any software that has anything to do with security (nowadays, this includes pretty much everything).
 
 In early 2026, I finally started noticing full-blown AI sceptics like me. Phew!
