@@ -171,7 +171,7 @@ BTW, AI slop and hallucinated coding bugs are the same side of the same coin.
 
 But AI slop is what ultimately may lead to the demise of LLMs. Remember 1. above? If you want your LLM to become "better" (however this is defined) you must train it with more data. But remember 3. above? If you train an LLM with its own vomit it will only become worse - the so-called [model collapse](https://en.wikipedia.org/wiki/Model_collapse). Until recently, this was not a problem. LLMs were trained on everything their creators could lay their hands on. Good or bad, all content on the Internet was human-generated and at least somewhat original.
 
-Discerning original content from AI slop is certainly not doable en masse - it is hard even for many humans, let alone the AI itself. Training an LLM one expert-vetoed article at a time will not prevent the bubble from bursting, even if it is a technically viable idea. So the LLM developers will have no choice but to feed their LLMs with data with ever greater AI slop content. It is very likely that "the best" LLMs ever will turn out to be those from 2025.
+Discerning original content from AI slop is certainly not doable en masse - it is hard even for many humans, let alone the AI itself. Training an LLM one expert-vetoed article at a time will not prevent the bubble from bursting, even if it is a technically viable idea. So the LLM developers will feed their LLMs with data with ever greater AI slop content, [no matter if they like it or not](https://www.404media.co/people-training-openais-ai-fired-for-using-ai-to-train-the-ai/). It is very likely that "the best" LLMs ever will turn out to be those from 2025.
 
 
 ## Copyright
