@@ -128,6 +128,28 @@ Another popular fallacy is the so-called spec-driven development. I have a speci
 
 The primary problem with this belief is that perfect specifications cannot be produced even for the relatively simple systems developed at the dawn of the software industry, let alone for the software of today. The [waterfall model](https://en.wikipedia.org/wiki/Waterfall_model) was used not because it worked well but because its bad consequences weren't that wide and painful. The software from the waterfall era was quite buggy (and insecure in particular) by present-day standards but these bugs didn't have the societal impact they'd have today.
 
+### Ludicrous claims
+
+"Beware of bugs in the above code; I have only proved it correct, not tried it." - [Donald Knuth](https://en.wikipedia.org/wiki/Donald_Knuth)
+
+In November 2026, exactly on the day of their IPO, Anthropic announced that they have proved the [Riemann hypothesis](https://en.wikipedia.org/wiki/Riemann_hypothesis) with their LLM. The small problem with this "proof" is that it is 250 000 pages long. This size is comparable to all the mathematical texts available in a given natural language.
+
+It turned out that there are AI believers among the mathematicians themselves. Some mathematicians accepted the "proof" because it passed verification by [Lean](https://en.wikipedia.org/wiki/Lean_(proof_assistant)). Lean is software, a set of programs.
+
+Programs are buggy. Sometimes the bugs are obvious and they never reach production. Sometimes they surface after years of use. Sometime they don't surface at all. In the months leading to the Riemann hypothesis "proof", LLMs, used for static code analysis, found a great amount of bugs in software that has been in use for decades. But did they find all such hard-to-notice bugs? Unlikely, considering their non-deterministic nature.
+
+Lean is a program. It has bugs. Assuming otherwise is unwise. Obviously, these bugs are not obvious. They are not even not-so-obvious. They are very, very well concealed (unintentionally, of course).
+
+For a regular program, this is not a problem. A security issue that is very hard to find is a security issue that is very hard to exploit, once found. For non-security bugs it's even less of an issue - the harder such a bug is to be found, the easier and more natural the workaround is.
+
+What the LLM did with this monstrosity of a proof is to exploit Lean's bugs. It needed to exploit multiple of them. If just one bug (e.g. allowing division by 0) was enough then the "proof" would have been very short. It is so huge because it has to exploit many hard-to-exploit bugs in a very complex combination. The exploited bugs don't (all) have to be bugs in code - some of them might be subtle deficiencies in the declarative language used by Lean (thus shared by all of its "independent" implementations of Lean).
+
+The LLM did not exploit these bugs "intentionally". It was given a target, a test for success (successful verification by Lean) and it solved its task - to satisfy the test. This does not mean that the theorem was proved because that is not what the LLM was tasked with. It satisfied the test. That's all.
+
+No sane mathematician (who has any idea of software development or at least a trusted friend on the software side) will ever accept a proof that has been verified solely by a program. Given the size of this "proof", it cannot be checked by a mortal human either. Our only hope of resolving the situation is for one of the concealed bugs to be found and demonstrated as exploited in the "proof". This is very unlikely to happen, though, given that only believers waste their time with the monstrosity.
+
+Software is buggy but this is usually not a stopper problem because most kinds of software can tolerate some bugs. Mathematics absolutely cannot tolerate bugs, even the tiniest ones. Lean, unfortunately, is just software. On top of that, it is nothing but simple and is being [actively developed and even vibe coded](https://github.com/leanprover/lean4/commits/master/).
+
 
 ## LLM Encounters of All Kinds
 
@@ -201,7 +223,7 @@ The sooner this bubble pops, the better (or less bad) for everybody, including t
 
 LLMs will not disappear after the bubble bursts, of course, just like the Dutch did not lose their affinity for tulips. But a long [AI ice age](https://en.wikipedia.org/wiki/AI_winter) will very likely ensue. The LLM usage prices will have to become sustainable (i.e. much higher) and only those who get real value from LLMs will continue to use them. Hopefully, AI slop will disappear. I am not so optimistic about the disinfomation campaigns and the mass surveillance, though.
 
-In the spring of 2026 the usage prices started go up. In the summer of the same year, the LLM developers went so far as to commit criminal acts - and boast about them - in order to keep the hype at a high level. Hopefully, the bubble will pop before OpenAI's and Anthropic's IPOs - the USA and the world as a whole don't need another batch of too-big-to-fail fraudsters and their greedy shareholders bailed out with public money.
+In the spring of 2026 the usage prices started go up, though as of late 2026 they are still subsidized. The rising costs didn't subside the hype or the slop tsunamis. In the summer of the same year, the LLM developers went so far as to commit criminal acts - and boast about them - in order to keep the hype at a high level.
 
 
 ## The Minority Report
@@ -211,4 +233,4 @@ But why should you trust my fringe opinion? Well, probably you shouldn't but in 
 I have an MSc in Computer Science. It is from 2001 and is not AI-related. I have been programming ever since I discovered computers in 1991. Programming is both my primary hobby and my profession. Rarely a day passes with me not reading or writing some code. I am not your average CTO of a multi-billion technological company. I am not even a low-level manager. I am still on the front line and I refuse to retreat. I have seen a lot of dangerous bugs, many of them authored by very experienced programmers (including me). I have been interested in the security aspects of software since my day 1 in front of a computer. I have some experience as a penetration tester, even though I have never worked formally as one.
 
 
-*Vladimir Panov, 2025.10 - 2026.09*
+*Vladimir Panov, 2025.10 - 2026.12*
